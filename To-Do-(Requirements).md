@@ -27,3 +27,15 @@ This document outlines the main parts of the project and their corresponding pie
 ### Certificates
 - [ ] View
 - [ ] Controller
+
+### Event
+- [ ] View
+- [ ] Controller
+
+### User
+- [ ] View
+- [ ] Controller
+
+### Error
+- [ ] View
+- [ ] Controller
