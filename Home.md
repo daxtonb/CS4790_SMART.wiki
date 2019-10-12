@@ -1,1 +1,1 @@
-Welcome to the CS4790_SMART wiki!
+# Wiki Page for "Delta Force" group. #
