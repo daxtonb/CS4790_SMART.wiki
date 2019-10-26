@@ -1,1 +1,1 @@
-![CS 4790 ERD](https://user-images.githubusercontent.com/42884219/67167754-a1e11600-f35a-11e9-8efb-dd372d392a89.png)
+[https://www.lucidchart.com/documents/view/8f163702-7617-4465-b0a9-024fd6a2c9c3/0_0](https://www.lucidchart.com/documents/view/8f163702-7617-4465-b0a9-024fd6a2c9c3/0_0)
